@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Table | L'Étoile Dorée</title>
+  <meta name="description" content="Secure your dining table at L'Étoile Dorée. Use our online reservation system to pick your preferred seating zone, dining date, and timing slots.">
+  
+  <!-- Bootstrap 5 CDN CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  
+  <!-- Google Fonts - Playfair Display (Serif) & Plus Jakarta Sans (Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300..800&display=swap" rel="stylesheet">
+</head>
+<body style="font-family: 'Plus Jakarta Sans', sans-serif;">
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg bg-dark-subtle border-bottom border-warning-subtle sticky-top">
+      <div class="container py-1">
+        <a class="navbar-brand text-warning fw-bold fs-3 d-flex align-items-center" href="index.html" style="font-family: 'Playfair Display', serif;">
+          <i class="bi bi-star-fill text-warning me-2 fs-4"></i>L'Étoile Dorée
+        </a>
+        <button class="navbar-toggler border-warning" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-semibold align-items-center">
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="index.html">Home</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="about.html">About Us</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="menu.html">Menu</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="services.html">Services</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="gallery.html">Gallery</a></li>
+            <li class="nav-item px-2"><a class="nav-link active text-warning" aria-current="page" href="reservation.html">Reservation</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="contact.html">Contact Us</a></li>
+            <li class="nav-item ms-3">
+              <a class="btn btn-warning text-dark fw-bold px-4 rounded-pill shadow-sm" href="reservation.html">Book A Table</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= SECTION 1: HERO HEADER ================= -->
+    <section class="py-5 text-center position-relative" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center; height: 35vh; min-height: 250px;">
+      <div class="position-absolute top-50 start-50 translate-middle w-100 px-4">
+        <h1 class="display-3 fw-bold text-warning mb-2" style="font-family: 'Playfair Display', serif;">Book A Table</h1>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-center mb-0">
+            <li class="breadcrumb-item"><a href="index.html" class="text-warning text-decoration-none">Home</a></li>
+            <li class="breadcrumb-item active text-light" aria-current="page">Reservation</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 2: AVAILABILITY STATUS BADGES ================= -->
+    <section class="py-4 bg-dark-subtle border-bottom border-warning-subtle" id="availability-status">
+      <div class="container">
+        <div class="row align-items-center g-3 text-center text-md-start">
+          <div class="col-md-3">
+            <h6 class="fw-bold text-light mb-0"><i class="bi bi-clock-history text-warning me-2"></i>Live Slot Status (Today):</h6>
+          </div>
+          <div class="col-md-9 d-flex flex-wrap justify-content-center justify-content-md-start gap-2">
+            <span class="badge bg-success text-dark fw-semibold px-3 py-2"><i class="bi bi-check-circle-fill me-1"></i>Lunch Slots (11 AM - 3 PM): Available</span>
+            <span class="badge bg-warning text-dark fw-semibold px-3 py-2"><i class="bi bi-exclamation-triangle-fill me-1"></i>Dinner Slots (7 PM - 9 PM): Filling Fast</span>
+            <span class="badge bg-danger text-light fw-semibold px-3 py-2"><i class="bi bi-slash-circle-fill me-1"></i>Late Night (9 PM - 11 PM): Fully Booked</span>
+            <span class="badge bg-info text-dark fw-semibold px-3 py-2"><i class="bi bi-star-fill me-1"></i>VIP Rooms: Available (Pre-booking req.)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 3: RESERVATION FORM ================= -->
+    <section class="py-5 bg-dark" id="reservation-section">
+      <div class="container py-2">
+        <div class="row g-5">
+          <!-- Form Card -->
+          <div class="col-lg-8">
+            <div class="bg-dark-subtle border border-warning rounded-4 p-4 p-md-5 shadow-lg">
+              <span class="text-warning fw-semibold text-uppercase tracking-widest d-block mb-2">Secure Reservation</span>
+              <h2 class="display-6 fw-bold text-light mb-4" style="font-family: 'Playfair Display', serif;">Request A Dining Table</h2>
+              
+              <form class="row g-3 needs-validation" action="#" method="POST" onsubmit="event.preventDefault(); return false;">
+                <!-- Full Name -->
+                <div class="col-md-6">
+                  <label for="res-name" class="form-label small text-muted">Full Name</label>
+                  <div class="input-group">
+                    <span class="input-group-text bg-dark border-secondary text-warning"><i class="bi bi-person-fill"></i></span>
+                    <input type="text" class="form-control bg-dark border-secondary text-light" id="res-name" placeholder="John Doe" required>
+                  </div>
+                </div>
+                <!-- Email -->
+                <div class="col-md-6">
+                  <label for="res-email" class="form-label small text-muted">Email Address</label>
+                  <div class="input-group">
+                    <span class="input-group-text bg-dark border-secondary text-warning"><i class="bi bi-envelope-fill"></i></span>
+                    <input type="email" class="form-control bg-dark border-secondary text-light" id="res-email" placeholder="john@example.com" required>
+                  </div>
+                </div>
+                <!-- Phone -->
+                <div class="col-md-6">
+                  <label for="res-phone" class="form-label small text-muted">Phone Number</label>
+                  <div class="input-group">
+                    <span class="input-group-text bg-dark border-secondary text-warning"><i class="bi bi-telephone-fill"></i></span>
+                    <input type="tel" class="form-control bg-dark border-secondary text-light" id="res-phone" placeholder="+1 (555) 000-0000" required>
+                  </div>
+                </div>
+                <!-- Date -->
+                <div class="col-md-6">
+                  <label for="res-date" class="form-label small text-muted">Reservation Date</label>
+                  <div class="input-group">
+                    <span class="input-group-text bg-dark border-secondary text-warning"><i class="bi bi-calendar3"></i></span>
+                    <input type="date" class="form-control bg-dark border-secondary text-light" id="res-date" required>
+                  </div>
+                </div>
+                <!-- Time Slot -->
+                <div class="col-md-4">
+                  <label for="res-time" class="form-label small text-muted">Select Timing</label>
+                  <select class="form-select bg-dark border-secondary text-light" id="res-time" required>
+                    <option value="" disabled selected>Choose slot...</option>
+                    <option value="11:30">Lunch — 11:30 AM</option>
+                    <option value="13:00">Lunch — 1:00 PM</option>
+                    <option value="17:30">Dinner — 5:30 PM (Early Bird)</option>
+                    <option value="19:00">Dinner — 7:00 PM (Peak)</option>
+                    <option value="20:30">Dinner — 8:30 PM</option>
+                  </select>
+                </div>
+                <!-- Guests -->
+                <div class="col-md-4">
+                  <label for="res-guests" class="form-label small text-muted">Number of Guests</label>
+                  <select class="form-select bg-dark border-secondary text-light" id="res-guests" required>
+                    <option value="" disabled selected>Choose guests...</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5-8">5-8 Guests (Lounge)</option>
+                  </select>
+                </div>
+                <!-- Seating Zone -->
+                <div class="col-md-4">
+                  <label for="res-zone" class="form-label small text-muted">Seating Zone Preference</label>
+                  <select class="form-select bg-dark border-secondary text-light" id="res-zone" required>
+                    <option value="main">Main Dining Deck</option>
+                    <option value="garden">Rooftop Sky Garden</option>
+                    <option value="booth">Intimate Candlelit Booth</option>
+                    <option value="vip">VIP Velvet Lounge</option>
+                  </select>
+                </div>
+                <!-- Special Request -->
+                <div class="col-12">
+                  <label for="res-notes" class="form-label small text-muted">Special Requests / Allergies / Occasion Details</label>
+                  <textarea class="form-control bg-dark border-secondary text-light" id="res-notes" rows="3" placeholder="Let us know if this is an anniversary celebration or if you have specific peanut/dairy allergies."></textarea>
+                </div>
+                <!-- Agreement -->
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input border-warning" type="checkbox" id="res-agree" required>
+                    <label class="form-check-label text-muted small" for="res-agree">
+                      I agree to L'Étoile Dorée's booking policies and dress code guidelines.
+                    </label>
+                  </div>
+                </div>
+                <!-- Submit -->
+                <div class="col-12 text-end">
+                  <button class="btn btn-warning text-dark fw-bold rounded-pill px-5 py-3 shadow" type="button" data-bs-toggle="modal" data-bs-target="#reservation-success-modal">Submit Booking Request</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Sideline Info -->
+          <div class="col-lg-4">
+            <!-- Table Timings -->
+            <div class="card bg-dark-subtle border border-secondary p-4 rounded-4 mb-4 shadow-sm">
+              <h5 class="fw-bold text-warning mb-3" style="font-family: 'Playfair Display', serif;"><i class="bi bi-calendar-week-fill me-2"></i>Weekly Schedule</h5>
+              <div class="table-responsive">
+                <table class="table table-dark table-hover border-secondary table-sm small text-muted mb-0">
+                  <thead>
+                    <tr>
+                      <th class="border-secondary text-light">Day</th>
+                      <th class="border-secondary text-light">Lunch</th>
+                      <th class="border-secondary text-light">Dinner</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Mon - Fri</td>
+                      <td>11:00 - 15:00</td>
+                      <td>17:00 - 22:00</td>
+                    </tr>
+                    <tr>
+                      <td>Saturday</td>
+                      <td>10:00 - 15:30</td>
+                      <td>17:00 - 23:00</td>
+                    </tr>
+                    <tr>
+                      <td>Sunday</td>
+                      <td colspan="2" class="text-center text-warning">11:00 - 21:00 (All Day)</td>
+                    </tr>
+                    <tr>
+                      <td class="text-warning-emphasis">Holidays</td>
+                      <td colspan="2" class="text-center">Closed (Private hires only)</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Guidelines Accordion -->
+            <div class="accordion border-0 shadow-sm" id="accordionGuidelines">
+              <div class="accordion-item bg-dark-subtle border border-secondary rounded-4 overflow-hidden mb-3">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed bg-dark text-warning fw-semibold small" type="button" data-bs-toggle="collapse" data-bs-target="#collapseGrace" aria-expanded="false" aria-controls="collapseGrace">
+                    <i class="bi bi-clock-history me-2"></i>Grace Period
+                  </button>
+                </h2>
+                <div id="collapseGrace" class="accordion-collapse collapse" data-bs-parent="#accordionGuidelines">
+                  <div class="accordion-body text-muted small bg-dark">
+                    We maintain booked tables for a maximum of 15 minutes past your scheduled reservation time. If running late, please contact our front desk immediately to prevent slot reassignment.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item bg-dark-subtle border border-secondary rounded-4 overflow-hidden mb-3">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed bg-dark text-warning fw-semibold small" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDress" aria-expanded="false" aria-controls="collapseDress">
+                    <i class="bi bi-person-workspace me-2"></i>Dress Code Guidelines
+                  </button>
+                </h2>
+                <div id="collapseDress" class="accordion-collapse collapse" data-bs-parent="#accordionGuidelines">
+                  <div class="accordion-body text-muted small bg-dark">
+                    Our dress code is **Smart Casual**. We kindly request guests refrain from wearing athletic shorts, singlets, rubber flip-flops, or casual caps in the main dining rooms.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item bg-dark-subtle border border-secondary rounded-4 overflow-hidden">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed bg-dark text-warning fw-semibold small" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCancellation" aria-expanded="false" aria-controls="collapseCancellation">
+                    <i class="bi bi-calendar-x me-2"></i>Cancellation Policy
+                  </button>
+                </h2>
+                <div id="collapseCancellation" class="accordion-collapse collapse" data-bs-parent="#accordionGuidelines">
+                  <div class="accordion-body text-muted small bg-dark">
+                    Cancellations or modification requests must be processed at least 24 hours prior. For no-shows on premium weekend slots, a reservation fee might be pre-calculated on subsequent bookings.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SUCCESS MODAL SIMULATION ================= -->
+    <div class="modal fade" id="reservation-success-modal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark border border-warning text-light rounded-4 text-center p-4">
+          <div class="mb-3">
+            <i class="bi bi-check-circle-fill text-warning display-2"></i>
+          </div>
+          <h3 class="fw-bold text-light mb-2" style="font-family: 'Playfair Display', serif;">Table Request Pending!</h3>
+          <div class="alert alert-secondary bg-dark-subtle text-light border-0 small mb-3">
+            <i class="bi bi-envelope-paper-fill text-warning me-2"></i>A verification SMS & Email link has been dispatched.
+          </div>
+          <p class="text-muted small">We verify all slot availability before issuing a final seat allocation ticket. Our front desk manager will confirm your table and mail you a booking receipt within 15 minutes.</p>
+          <div class="border-top border-secondary pt-3 mt-3 d-flex justify-content-center gap-2">
+            <a href="index.html" class="btn btn-outline-warning rounded-pill px-4">Back to Home</a>
+            <button class="btn btn-warning text-dark fw-bold rounded-pill px-4" data-bs-dismiss="modal">Excellent</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-dark-subtle border-top border-warning-subtle py-5 mt-auto text-light">
+    <div class="container">
+      <div class="row g-4">
+        <!-- About Column -->
+        <div class="col-lg-4 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;"><i class="bi bi-star-fill me-2"></i>L'Étoile Dorée</h5>
+          <p class="text-muted small leading-relaxed">Experience culinary excellence where tradition meets modern innovation. Our award-winning chefs craft masterpieces from organic, locally-sourced ingredients to bring you a dining experience like no other.</p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html" class="text-decoration-none text-muted small link-warning">Home</a></li>
+            <li class="mb-2"><a href="about.html" class="text-decoration-none text-muted small link-warning">About Us</a></li>
+            <li class="mb-2"><a href="menu.html" class="text-decoration-none text-muted small link-warning">Our Menu</a></li>
+            <li class="mb-2"><a href="services.html" class="text-decoration-none text-muted small link-warning">Services</a></li>
+            <li class="mb-2"><a href="gallery.html" class="text-decoration-none text-muted small link-warning">Gallery</a></li>
+          </ul>
+        </div>
+        <!-- Opening Hours -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;">Opening Hours</h5>
+          <ul class="list-unstyled text-muted small">
+            <li class="mb-2 d-flex justify-content-between"><span>Monday - Friday</span> <span>11:00 AM - 10:00 PM</span></li>
+            <li class="mb-2 d-flex justify-content-between"><span>Saturday</span> <span>10:00 AM - 11:00 PM</span></li>
+            <li class="mb-2 d-flex justify-content-between"><span>Sunday</span> <span>10:00 AM - 9:00 PM</span></li>
+            <li class="mb-2 border-top border-secondary pt-2 text-warning d-flex justify-content-between fw-bold"><span>Happy Hours</span> <span>4:00 PM - 7:00 PM</span></li>
+          </ul>
+        </div>
+        <!-- Contact & Newsletter -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;">Newsletter</h5>
+          <p class="text-muted small">Subscribe for gourmet recipes, events, and special promo alerts.</p>
+          <form class="input-group mb-3">
+            <input type="email" class="form-control bg-dark border-secondary text-white small" placeholder="Your Email" aria-label="Recipient's email" required>
+            <button class="btn btn-warning text-dark fw-bold" type="submit">Join</button>
+          </form>
+          <p class="text-muted small mb-1"><i class="bi bi-geo-alt-fill text-warning me-2"></i>123 Gourmet Blvd, Food City</p>
+          <p class="text-muted small mb-0"><i class="bi bi-telephone-fill text-warning me-2"></i>+1 (555) 123-4567</p>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="text-muted mb-0 small">&copy; 2026 L'Étoile Dorée. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="text-muted mb-0 small">Designed as a premium College Mini-Project.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 CDN JS Bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

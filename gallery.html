@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | L'Étoile Dorée</title>
+  <meta name="description" content="Take a visual journey of L'Étoile Dorée. Explore high-quality photos of our luxury dining room, signature plates, and past private banquets.">
+  
+  <!-- Bootstrap 5 CDN CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  
+  <!-- Google Fonts - Playfair Display (Serif) & Plus Jakarta Sans (Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300..800&display=swap" rel="stylesheet">
+</head>
+<body style="font-family: 'Plus Jakarta Sans', sans-serif;">
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg bg-dark-subtle border-bottom border-warning-subtle sticky-top">
+      <div class="container py-1">
+        <a class="navbar-brand text-warning fw-bold fs-3 d-flex align-items-center" href="index.html" style="font-family: 'Playfair Display', serif;">
+          <i class="bi bi-star-fill text-warning me-2 fs-4"></i>L'Étoile Dorée
+        </a>
+        <button class="navbar-toggler border-warning" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-semibold align-items-center">
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="index.html">Home</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="about.html">About Us</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="menu.html">Menu</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="services.html">Services</a></li>
+            <li class="nav-item px-2"><a class="nav-link active text-warning" aria-current="page" href="gallery.html">Gallery</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="reservation.html">Reservation</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="contact.html">Contact Us</a></li>
+            <li class="nav-item ms-3">
+              <a class="btn btn-warning text-dark fw-bold px-4 rounded-pill shadow-sm" href="reservation.html">Book A Table</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= SECTION 1: HERO HEADER ================= -->
+    <section class="py-5 text-center position-relative" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center; height: 35vh; min-height: 250px;">
+      <div class="position-absolute top-50 start-50 translate-middle w-100 px-4">
+        <h1 class="display-3 fw-bold text-warning mb-2" style="font-family: 'Playfair Display', serif;">Visual Journey</h1>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-center mb-0">
+            <li class="breadcrumb-item"><a href="index.html" class="text-warning text-decoration-none">Home</a></li>
+            <li class="breadcrumb-item active text-light" aria-current="page">Gallery</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 2: GALLERY FILTERS ================= -->
+    <section class="py-5 bg-dark">
+      <div class="container py-2">
+        <div class="text-center mb-5">
+          <span class="text-warning fw-semibold text-uppercase tracking-widest d-block mb-2">Aesthetic Portfolios</span>
+          <h2 class="display-5 fw-bold text-light" style="font-family: 'Playfair Display', serif;">Captured Moments</h2>
+          <hr class="mx-auto border-warning opacity-75" style="width: 80px; border-width: 3px;">
+        </div>
+
+        <div class="d-flex justify-content-center mb-4">
+          <ul class="nav nav-tabs border-secondary bg-dark-subtle p-2 rounded-4" id="galleryTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active text-light fw-semibold px-4 rounded-3" id="all-tab" data-bs-toggle="tab" data-bs-target="#all-gallery" type="button" role="tab" aria-selected="true">All photos</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-light fw-semibold px-4 rounded-3" id="interior-tab" data-bs-toggle="tab" data-bs-target="#interior-gallery" type="button" role="tab" aria-selected="false">Interior Ambiance</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-light fw-semibold px-4 rounded-3" id="food-tab" data-bs-toggle="tab" data-bs-target="#food-gallery" type="button" role="tab" aria-selected="false">Gourmet Creations</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-light fw-semibold px-4 rounded-3" id="events-tab" data-bs-toggle="tab" data-bs-target="#events-gallery" type="button" role="tab" aria-selected="false">Banquets & Events</button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- ================= TAB CONTENT GRIDS ================= -->
+        <div class="tab-content" id="galleryTabsContent">
+          
+          <!-- ALL PHOTOS -->
+          <div class="tab-pane fade show active" id="all-gallery" role="tabpanel" aria-labelledby="all-tab">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+              <!-- Item 1 -->
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative group" style="cursor: pointer;">
+                  <img src="./img/image copy 14.png" class="img-fluid object-fit-cover w-100" style="height: 280px; transition: 0.4s;" alt="Lounge Area">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-70 d-flex flex-column justify-content-center align-items-center opacity-0 hover-opacity-100" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <span class="badge bg-warning text-dark fw-bold px-3 py-1 mb-2">Interior</span>
+                    <h5 class="text-light fw-bold mb-0">VIP Lounge Lounge</h5>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 2 -->
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative group" style="cursor: pointer;">
+                  <img src="./img/image copy 15.png" class="img-fluid object-fit-cover w-100" style="height: 280px; transition: 0.4s;" alt="Truffle Steak">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-70 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <span class="badge bg-warning text-dark fw-bold px-3 py-1 mb-2">Dishes</span>
+                    <h5 class="text-light fw-bold mb-0">Truffle Ribeye Steak</h5>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 3 -->
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative group" style="cursor: pointer;">
+                  <img src="./img/image copy 16.png" class="img-fluid object-fit-cover w-100" style="height: 280px; transition: 0.4s;" alt="Catering Setup">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-70 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <span class="badge bg-warning text-dark fw-bold px-3 py-1 mb-2">Events</span>
+                    <h5 class="text-light fw-bold mb-0">Corporate Tasting Buffet</h5>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 4 -->
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative group" style="cursor: pointer;">
+                  <img src="./img/image copy 17.png" class="img-fluid object-fit-cover w-100" style="height: 280px; transition: 0.4s;" alt="Table view">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-70 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <span class="badge bg-warning text-dark fw-bold px-3 py-1 mb-2">Interior</span>
+                    <h5 class="text-light fw-bold mb-0">Main Dining Deck</h5>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 5 -->
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative group" style="cursor: pointer;">
+                  <img src="./img/image copy 4.png" class="img-fluid object-fit-cover w-100" style="height: 280px; transition: 0.4s;" alt="Beet Salad">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-70 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <span class="badge bg-warning text-dark fw-bold px-3 py-1 mb-2">Dishes</span>
+                    <h5 class="text-light fw-bold mb-0">Roasted Goat Beet Salad</h5>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 6 -->
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative group" style="cursor: pointer;">
+                  <img src="./img/image copy 2.png" class="img-fluid object-fit-cover w-100" style="height: 280px; transition: 0.4s;" alt="Wine Tasting">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-70 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <span class="badge bg-warning text-dark fw-bold px-3 py-1 mb-2">Events</span>
+                    <h5 class="text-light fw-bold mb-0">Private Wine Tasting Gala</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- INTERIOR ONLY -->
+          <div class="tab-pane fade" id="interior-gallery" role="tabpanel" aria-labelledby="interior-tab">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative" style="cursor: pointer;">
+                  <img src="./img/image.png" class="img-fluid object-fit-cover w-100" style="height: 280px;" alt="VIP Lounge Lounge">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-75 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <h5 class="text-warning fw-bold mb-0">VIP Lounge Lounge</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative" style="cursor: pointer;">
+                  <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" class="img-fluid object-fit-cover w-100" style="height: 280px;" alt="Main Dining Deck">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-75 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <h5 class="text-warning fw-bold mb-0">Main Dining Deck</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative" style="cursor: pointer;">
+                  <img src="https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=600&q=80" class="img-fluid object-fit-cover w-100" style="height: 280px;" alt="Alfresco Deck">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-75 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <h5 class="text-warning fw-bold mb-0">Alfresco Garden Dining</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- FOOD ONLY -->
+          <div class="tab-pane fade" id="food-gallery" role="tabpanel" aria-labelledby="food-tab">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative" style="cursor: pointer;">
+                  <img src="./img/image copy 18.png" class="img-fluid object-fit-cover w-100" style="height: 280px;" alt="Steak">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-75 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <h5 class="text-warning fw-bold mb-0">Truffle Ribeye Steak</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative" style="cursor: pointer;">
+                  <img src="./img/image copy 19.png" class="img-fluid object-fit-cover w-100" style="height: 280px;" alt="Salad">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-75 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <h5 class="text-warning fw-bold mb-0">Roasted Beet Goat Salad</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative" style="cursor: pointer;">
+                  <img src="https://images.unsplash.com/photo-1534482421-64566f976cfa?auto=format&fit=crop&w=600&q=80" class="img-fluid object-fit-cover w-100" style="height: 280px;" alt="Lobster">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-75 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <h5 class="text-warning fw-bold mb-0">Lobster Thermidor</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- EVENTS ONLY -->
+          <div class="tab-pane fade" id="events-gallery" role="tabpanel" aria-labelledby="events-tab">
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative" style="cursor: pointer;">
+                  <img src="./img/image copy 21.png" class="img-fluid object-fit-cover w-100" style="height: 280px;" alt="Catering Setup">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-75 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <h5 class="text-warning fw-bold mb-0">Corporate Tasting Buffet</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative" style="cursor: pointer;">
+                  <img src="./img/image copy 20.png" class="img-fluid object-fit-cover w-100" style="height: 280px;" alt="Wine Tasting">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-75 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <h5 class="text-warning fw-bold mb-0">Private Wine Tasting Gala</h5>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card bg-dark border-0 rounded-4 overflow-hidden shadow-sm position-relative" style="cursor: pointer;">
+                  <img src="./img/image copy 22.png " class="img-fluid object-fit-cover w-100" style="height: 280px;" alt="Decor">
+                  <div class="position-absolute start-0 end-0 top-0 bottom-0 bg-dark bg-opacity-75 d-flex flex-column justify-content-center align-items-center opacity-0" style="transition: 0.3s;" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0">
+                    <h5 class="text-warning fw-bold mb-0">Artisanal Banquet Decor</h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 3: VIDEO TRAILER RATIO ================= -->
+    <section class="py-5 bg-dark-subtle" id="video-trailer">
+      <div class="container py-4">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6">
+            <span class="text-warning fw-semibold text-uppercase tracking-widest d-block mb-2">Cinematic Showcase</span>
+            <h3 class="display-6 fw-bold text-light mb-4" style="font-family: 'Playfair Display', serif;">Behind The Scenes of L'Étoile Dorée</h3>
+            <p class="text-muted leading-relaxed mb-4">Watch our head chefs curate organic items, craft secret reduction sauces, plate fine crystals, and organize weddings. Our short documentary video gives a small sneak peek inside the hearts of our team.</p>
+            <p class="text-muted small"><i class="bi bi-play-circle text-warning me-2 fs-5"></i>Run length: 2 mins 45 secs | High Definition 1080p</p>
+            <a href="about.html" class="btn btn-outline-warning rounded-pill mt-3 px-4">Read About Our Kitchen</a>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="ratio ratio-16x9 rounded-4 overflow-hidden border border-secondary shadow-lg">
+              <!-- Using standard embed placeholder to demonstrate high-quality layout -->
+              <video src="./video.mp4" controls muted></video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-dark-subtle border-top border-warning-subtle py-5 mt-auto text-light">
+    <div class="container">
+      <div class="row g-4">
+        <!-- About Column -->
+        <div class="col-lg-4 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;"><i class="bi bi-star-fill me-2"></i>L'Étoile Dorée</h5>
+          <p class="text-muted small leading-relaxed">Experience culinary excellence where tradition meets modern innovation. Our award-winning chefs craft masterpieces from organic, locally-sourced ingredients to bring you a dining experience like no other.</p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html" class="text-decoration-none text-muted small link-warning">Home</a></li>
+            <li class="mb-2"><a href="about.html" class="text-decoration-none text-muted small link-warning">About Us</a></li>
+            <li class="mb-2"><a href="menu.html" class="text-decoration-none text-muted small link-warning">Our Menu</a></li>
+            <li class="mb-2"><a href="services.html" class="text-decoration-none text-muted small link-warning">Services</a></li>
+            <li class="mb-2"><a href="gallery.html" class="text-decoration-none text-muted small link-warning">Gallery</a></li>
+          </ul>
+        </div>
+        <!-- Opening Hours -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;">Opening Hours</h5>
+          <ul class="list-unstyled text-muted small">
+            <li class="mb-2 d-flex justify-content-between"><span>Monday - Friday</span> <span>11:00 AM - 10:00 PM</span></li>
+            <li class="mb-2 d-flex justify-content-between"><span>Saturday</span> <span>10:00 AM - 11:00 PM</span></li>
+            <li class="mb-2 d-flex justify-content-between"><span>Sunday</span> <span>10:00 AM - 9:00 PM</span></li>
+            <li class="mb-2 border-top border-secondary pt-2 text-warning d-flex justify-content-between fw-bold"><span>Happy Hours</span> <span>4:00 PM - 7:00 PM</span></li>
+          </ul>
+        </div>
+        <!-- Contact & Newsletter -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;">Newsletter</h5>
+          <p class="text-muted small">Subscribe for gourmet recipes, events, and special promo alerts.</p>
+          <form class="input-group mb-3">
+            <input type="email" class="form-control bg-dark border-secondary text-white small" placeholder="Your Email" aria-label="Recipient's email" required>
+            <button class="btn btn-warning text-dark fw-bold" type="submit">Join</button>
+          </form>
+          <p class="text-muted small mb-1"><i class="bi bi-geo-alt-fill text-warning me-2"></i>123 Gourmet Blvd, Food City</p>
+          <p class="text-muted small mb-0"><i class="bi bi-telephone-fill text-warning me-2"></i>+1 (555) 123-4567</p>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="text-muted mb-0 small">&copy; 2026 L'Étoile Dorée. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="text-muted mb-0 small">Designed as a premium College Mini-Project.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 CDN JS Bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

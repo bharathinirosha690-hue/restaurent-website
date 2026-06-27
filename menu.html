@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Menu | L'Étoile Dorée</title>
+  <meta name="description" content="Explore our curated menu of fine French-Mediterranean gastronomy, ranging from organic starters and dry-aged steaks to hand-churned desserts.">
+  
+  <!-- Bootstrap 5 CDN CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  
+  <!-- Google Fonts - Playfair Display (Serif) & Plus Jakarta Sans (Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300..800&display=swap" rel="stylesheet">
+</head>
+<body style="font-family: 'Plus Jakarta Sans', sans-serif;">
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg bg-dark-subtle border-bottom border-warning-subtle sticky-top">
+      <div class="container py-1">
+        <a class="navbar-brand text-warning fw-bold fs-3 d-flex align-items-center" href="index.html" style="font-family: 'Playfair Display', serif;">
+          <i class="bi bi-star-fill text-warning me-2 fs-4"></i>L'Étoile Dorée
+        </a>
+        <button class="navbar-toggler border-warning" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-semibold align-items-center">
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="index.html">Home</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="about.html">About Us</a></li>
+            <li class="nav-item px-2"><a class="nav-link active text-warning" aria-current="page" href="menu.html">Menu</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="services.html">Services</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="gallery.html">Gallery</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="reservation.html">Reservation</a></li>
+            <li class="nav-item px-2"><a class="nav-link text-light link-warning" href="contact.html">Contact Us</a></li>
+            <li class="nav-item ms-3">
+              <a class="btn btn-warning text-dark fw-bold px-4 rounded-pill shadow-sm" href="reservation.html">Book A Table</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= SECTION 1: HERO HEADER ================= -->
+    <section class="py-5 text-center position-relative" style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center; height: 35vh; min-height: 250px;">
+      <div class="position-absolute top-50 start-50 translate-middle w-100 px-4">
+        <h1 class="display-3 fw-bold text-warning mb-2" style="font-family: 'Playfair Display', serif;">Our Exquisite Menu</h1>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb justify-content-center mb-0">
+            <li class="breadcrumb-item"><a href="index.html" class="text-warning text-decoration-none">Home</a></li>
+            <li class="breadcrumb-item active text-light" aria-current="page">Menu</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 2: CATEGORY NAV-PILLS ================= -->
+    <section class="py-5 bg-dark">
+      <div class="container py-2">
+        <div class="d-flex justify-content-center mb-5">
+          <ul class="nav nav-pills bg-dark-subtle p-2 rounded-pill border border-secondary" id="menuTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link active text-light px-4 py-2 rounded-pill fw-semibold" id="starters-tab" data-bs-toggle="pill" data-bs-target="#starters" type="button" role="tab" aria-controls="starters" aria-selected="true"><i class="bi bi-egg-fried me-2 text-warning"></i>Starters</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-light px-4 py-2 rounded-pill fw-semibold" id="mains-tab" data-bs-toggle="pill" data-bs-target="#mains" type="button" role="tab" aria-controls="mains" aria-selected="false"><i class="bi bi-fire me-2 text-warning"></i>Main Course</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-light px-4 py-2 rounded-pill fw-semibold" id="desserts-tab" data-bs-toggle="pill" data-bs-target="#desserts" type="button" role="tab" aria-controls="desserts" aria-selected="false"><i class="bi bi-cake2-fill me-2 text-warning"></i>Desserts</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-light px-4 py-2 rounded-pill fw-semibold" id="beverages-tab" data-bs-toggle="pill" data-bs-target="#beverages" type="button" role="tab" aria-controls="beverages" aria-selected="false"><i class="bi bi-cup-straw me-2 text-warning"></i>Beverages</button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- ================= TAB CONTENTS ================= -->
+        <div class="tab-content" id="menuTabsContent">
+          
+          <!-- STARTERS TAB -->
+          <div class="tab-pane fade show active" id="starters" role="tabpanel" aria-labelledby="starters-tab">
+            <div class="row g-4">
+              <!-- Item 1 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="./img/image copy 3.png" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Roasted Beet Salad">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Roasted Beet & Goat Cheese</h5>
+                      <span class="text-warning fw-bold">$16.00</span>
+                    </div>
+                    <p class="text-muted small mb-2">Organic heirloom beets roasted with wild honey, organic soft goat cheese cream, caramelized walnuts, and aged Modena balsamic drizzle.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-success-subtle text-success border border-success small me-1">Vegetarian</span>
+                        <span class="badge bg-warning-subtle text-warning border border-warning small">Gluten-Free</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-beet">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 2 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="./img/image copy 4.png" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Seafood Soup">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Creamy Seafood Bisque</h5>
+                      <span class="text-warning fw-bold">$22.00</span>
+                    </div>
+                    <p class="text-muted small mb-2">Slow-simmered lobster shell broth with scallops, prawns, fresh crab meat, flavored with orange zest, thyme, and a dash of cognac creme.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-danger-subtle text-danger border border-danger small me-1">Popular</span>
+                        <span class="badge bg-info-subtle text-info border border-info small">Shellfish</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-bisque">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 3 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="./img/image copy 5.png" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Artisanal Bruschetta">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Truffle Wild Mushroom Crostini</h5>
+                      <span class="text-warning fw-bold">$18.00</span>
+                    </div>
+                    <p class="text-muted small mb-2">Sautéed porcini and chanterelle mushrooms in garlic cream, spread over rustic toasted sourdough bread and drizzled with fresh white truffle oil.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-success-subtle text-success border border-success small me-1">Vegetarian</span>
+                        <span class="badge bg-warning text-dark fw-bold small">Chef Special</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-crostini">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 4 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="./img/image copy 6.png" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Tuna Tartare">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Pacific Bluefin Tuna Tartare</h5>
+                      <span class="text-warning fw-bold">$20.00</span>
+                    </div>
+                    <p class="text-muted small mb-2">Raw diced bluefin tuna marinated in lime, sesame ginger, avocado puree layer, micro-greens, served with crisp artisanal rice paper chips.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-info-subtle text-info border border-info small me-1">Raw Seafood</span>
+                        <span class="badge bg-danger-subtle text-danger border border-danger small">Signature</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-tuna">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MAIN COURSE TAB -->
+          <div class="tab-pane fade" id="mains" role="tabpanel" aria-labelledby="mains-tab">
+            <div class="row g-4">
+              <!-- Item 1 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="./img/image copy 7.png" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Truffle Steak">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Ribeye w/ Truffle Butter</h5>
+                      <span class="text-warning fw-bold">$48.00</span>
+                    </div>
+                    <p class="text-muted small mb-2">Dry-aged Black Angus ribeye cooked over cherrywood, smothered in house-churned Italian white truffle butter and organic micro-greens.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-warning text-dark fw-bold small me-1">Chef Special</span>
+                        <span class="badge bg-danger-subtle text-danger border border-danger small">Premium Cut</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-steak">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Item 2 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="./img/image copy 8.png" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Lobster Thermidor">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Lobster Thermidor</h5>
+                      <span class="text-warning fw-bold">$55.00</span>
+                    </div>
+                    <p class="text-muted small mb-2">Fresh Atlantic lobster tail baked in a rich, creamy cognac-infused mustard sauce, topped with Gruyère cheese crust and fresh tarragon.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-danger text-light fw-bold small me-1">Best Seller</span>
+                        <span class="badge bg-info-subtle text-info border border-info small">Shellfish</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-lobster">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 3 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="./img/image copy 9.png" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Saffron Risotto">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Saffron Porcini Risotto</h5>
+                      <span class="text-warning fw-bold">$36.00</span>
+                    </div>
+                    <p class="text-muted small mb-2">Slow-cooked Carnaroli rice enriched with premium Iranian saffron, organic porcini mushrooms, finished with parmigiano reggiano aged 24 months.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-success-subtle text-success border border-success small me-1">Vegetarian</span>
+                        <span class="badge bg-warning-subtle text-warning border border-warning small">Gluten-Free</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-risotto">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 4 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="./img/image copy 10.png" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Pan Seared Duck">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Pan-Seared Duck Breast</h5>
+                      <span class="text-warning fw-bold">$42.00</span>
+                    </div>
+                    <p class="text-muted small mb-2">Tender duck breast seared until crisp, served with roasted sweet potato mash, honeyed baby carrots, finished with a tart dark cherry wine reduction.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-danger-subtle text-danger border border-danger small me-1">Signature</span>
+                        <span class="badge bg-warning text-dark fw-bold small">New Choice</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-duck">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- DESSERTS TAB -->
+          <div class="tab-pane fade" id="desserts" role="tabpanel" aria-labelledby="desserts-tab">
+            <div class="row g-4">
+              <!-- Item 1 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="./img/image copy 11.png" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Creme Brulee">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Vanilla Bean Crème Brûlée</h5>
+                      <span class="text-warning fw-bold">$14.00</span>
+                    </div>
+                    <p class="text-muted small mb-2">Classic Madagascar vanilla custard base, fire-torched organic cane sugar shell, served with fresh raspberries and baby mint leaf.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-warning-subtle text-warning border border-warning small me-1">Gluten-Free</span>
+                        <span class="badge bg-success-subtle text-success border border-success small">Classic</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-brulee">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 2 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="./img/image copy 13.png" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Chocolate Souffle">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Decadent Chocolate Soufflé</h5>
+                      <span class="text-warning fw-bold">$16.00</span>
+                    </div>
+                    <p class="text-muted small mb-2">Warm, rising dark Belgian chocolate cake with a molten center, served with house-churned organic vanilla bean ice cream scoop.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-danger-subtle text-danger border border-danger small me-1">Popular</span>
+                        <span class="badge bg-warning text-dark fw-bold small">Baked To Order</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-souffle">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- BEVERAGES TAB -->
+          <div class="tab-pane fade" id="beverages" role="tabpanel" aria-labelledby="beverages-tab">
+            <div class="row g-4">
+              <!-- Item 1 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="./img/image copy 12.png" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Pinot Noir">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Pinot Noir (Reserve Vintage)</h5>
+                      <span class="text-warning fw-bold">$18.00 <small class="text-muted" style="font-size:0.75rem;">/glass</small></span>
+                    </div>
+                    <p class="text-muted small mb-2">Medium-bodied organic French red wine with rich cherry, plum, and subtle earthy oak notes, handpicked by our award-winning sommelier.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-success-subtle text-success border border-success small me-1">Vegan</span>
+                        <span class="badge bg-warning text-dark fw-bold small">Sommelier Pick</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-wine">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Item 2 -->
+              <div class="col-md-6">
+                <div class="card bg-dark-subtle border border-secondary rounded-4 p-3 h-100 shadow-sm d-flex flex-row align-items-center gap-4">
+                  <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=150&h=150&q=80" class="rounded-3 object-fit-cover d-none d-sm-block" style="width: 120px; height: 120px;" alt="Botanical Mocktail">
+                  <div class="flex-grow-1">
+                    <div class="d-flex justify-content-between align-items-start border-bottom border-secondary-subtle pb-2 mb-2">
+                      <h5 class="text-light fw-bold mb-0">Hibiscus Elderflower Fizz</h5>
+                      <span class="text-warning fw-bold">$10.00</span>
+                    </div>
+                    <p class="text-muted small mb-2">A refreshing alcohol-free botanic beverage crafted with wild hibiscus extracts, sweet elderflower cordial, sparkling spring water, and lemon twist.</p>
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div>
+                        <span class="badge bg-success-subtle text-success border border-success small me-1">Vegan</span>
+                        <span class="badge bg-info-subtle text-info border border-info small">Mocktail</span>
+                      </div>
+                      <button class="btn btn-sm btn-link text-warning p-0 text-decoration-none" data-bs-toggle="modal" data-bs-target="#modal-mocktail">Details <i class="bi bi-arrow-right-short"></i></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 3: EXCLUSIVE COMBO ALERTS ================= -->
+    <section class="py-5 bg-dark-subtle" id="combo-offers">
+      <div class="container py-2">
+        <div class="text-center mb-5">
+          <span class="text-warning fw-semibold text-uppercase tracking-widest d-block mb-2">Value Dining Options</span>
+          <h2 class="display-5 fw-bold text-light" style="font-family: 'Playfair Display', serif;">Curated Combo Experiences</h2>
+          <hr class="mx-auto border-warning opacity-75" style="width: 80px; border-width: 3px;">
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card border-info bg-info-subtle text-dark p-4 rounded-4 shadow-sm h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <i class="bi bi-rocket-takeoff-fill text-info fs-1"></i>
+                <h4 class="fw-bold mb-0">Express Gastronomy Lunch</h4>
+              </div>
+              <p class="mb-4 text-dark-emphasis small">Perfect for corporate meetings or quick schedules. Indulge in one Starter (Beet Salad), one Main Course (Saffron Risotto), and a cup of organic French press coffee.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto border-top border-info-subtle pt-3">
+                <span class="fs-3 fw-bold text-dark">$35.00 <small class="fs-6 fw-normal text-muted">/ Guest</small></span>
+                <span class="badge bg-info text-dark fw-bold px-3 py-2 rounded-pill">Available 11 AM - 3 PM</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card border-warning bg-warning-subtle text-dark p-4 rounded-4 shadow-sm h-100">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <i class="bi bi-award-fill text-warning-emphasis fs-1"></i>
+                <h4 class="fw-bold mb-0">Sommelier's Degustation Package</h4>
+              </div>
+              <p class="mb-4 text-dark-emphasis small">Treat yourself to our highest signature dining experience. A 5-course curated tour of our menu, complete with standard organic wine pairings and custom pastry desserts.</p>
+              <div class="d-flex justify-content-between align-items-center mt-auto border-top border-warning-subtle pt-3">
+                <span class="fs-3 fw-bold text-dark">$110.00 <small class="fs-6 fw-normal text-muted">/ Guest</small></span>
+                <span class="badge bg-warning text-dark fw-bold px-3 py-2 rounded-pill">Dinner Slots Only</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MODAL DIALOGS FOR ITEMS ================= -->
+    <!-- Modal 1: Ribeye Steak -->
+    <div class="modal fade" id="modal-steak" tabindex="-1" aria-labelledby="modalSteakLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark-subtle border border-warning rounded-4 shadow-lg text-light">
+          <div class="modal-header border-secondary">
+            <h5 class="modal-title fw-bold text-warning" id="modalSteakLabel" style="font-family: 'Playfair Display', serif;"><i class="bi bi-fire me-2"></i>Ribeye w/ Truffle Butter</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-3 mb-3 object-fit-cover w-100" style="height:200px;" alt="Steak">
+            <h6 class="fw-bold text-light mb-1">Description:</h6>
+            <p class="text-muted small">Our dry-aged Black Angus beef is sourced from biological grasslands. Cooked over cherrywood fire coals and rested to seal in juices. Served with wild mushrooms and truffle oil emulsion.</p>
+            
+            <h6 class="fw-bold text-light mb-2">Allergens & Dietary:</h6>
+            <div class="mb-3">
+              <span class="badge bg-danger-subtle text-danger border border-danger small">Dairy (Butter)</span>
+              <span class="badge bg-warning text-dark fw-semibold small">Gluten-Free</span>
+            </div>
+
+            <h6 class="fw-bold text-light mb-2">Nutritional Values (Approx.):</h6>
+            <div class="row text-center g-2 text-muted small">
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>720</strong><br>Calories</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>54g</strong><br>Protein</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>38g</strong><br>Fats</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>2g</strong><br>Carbs</div></div>
+            </div>
+          </div>
+          <div class="modal-footer border-secondary">
+            <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+            <a href="reservation.html" class="btn btn-warning text-dark fw-bold rounded-pill px-4">Reserve Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 2: Lobster Thermidor -->
+    <div class="modal fade" id="modal-lobster" tabindex="-1" aria-labelledby="modalLobsterLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark-subtle border border-warning rounded-4 shadow-lg text-light">
+          <div class="modal-header border-secondary">
+            <h5 class="modal-title fw-bold text-warning" id="modalLobsterLabel" style="font-family: 'Playfair Display', serif;"><i class="bi bi-droplet-fill me-2"></i>Lobster Thermidor</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="https://images.unsplash.com/photo-1534482421-64566f976cfa?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-3 mb-3 object-fit-cover w-100" style="height:200px;" alt="Lobster">
+            <h6 class="fw-bold text-light mb-1">Description:</h6>
+            <p class="text-muted small">A luxurious French classic. Sustainably caught Maine lobster tail, cooked, diced, and folded into a mustard cream cognac reduction, returned to the shell and baked with rich Gruyère cheese.</p>
+            
+            <h6 class="fw-bold text-light mb-2">Allergens & Dietary:</h6>
+            <div class="mb-3">
+              <span class="badge bg-danger-subtle text-danger border border-danger small">Shellfish</span>
+              <span class="badge bg-danger-subtle text-danger border border-danger small">Dairy</span>
+              <span class="badge bg-danger-subtle text-danger border border-danger small">Alcohol (Cognac)</span>
+            </div>
+
+            <h6 class="fw-bold text-light mb-2">Nutritional Values (Approx.):</h6>
+            <div class="row text-center g-2 text-muted small">
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>650</strong><br>Calories</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>48g</strong><br>Protein</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>34g</strong><br>Fats</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>8g</strong><br>Carbs</div></div>
+            </div>
+          </div>
+          <div class="modal-footer border-secondary">
+            <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+            <a href="reservation.html" class="btn btn-warning text-dark fw-bold rounded-pill px-4">Reserve Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 3: Beet Salad -->
+    <div class="modal fade" id="modal-beet" tabindex="-1" aria-labelledby="modalBeetLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark-subtle border border-warning rounded-4 shadow-lg text-light">
+          <div class="modal-header border-secondary">
+            <h5 class="modal-title fw-bold text-warning" id="modalBeetLabel" style="font-family: 'Playfair Display', serif;"><i class="bi bi-flower1 me-2"></i>Roasted Beet & Goat Cheese</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-3 mb-3 object-fit-cover w-100" style="height:200px;" alt="Beet Salad">
+            <h6 class="fw-bold text-light mb-1">Description:</h6>
+            <p class="text-muted small">Organic golden and red beets roasted to perfection. Paired with soft, imported Italian goat cheese, caramelized candied walnuts, and organic baby lettuce dressed in aged balsamic reduction.</p>
+            
+            <h6 class="fw-bold text-light mb-2">Allergens & Dietary:</h6>
+            <div class="mb-3">
+              <span class="badge bg-success-subtle text-success border border-success small me-1">Vegetarian</span>
+              <span class="badge bg-warning-subtle text-warning border border-warning small me-1">Gluten-Free</span>
+              <span class="badge bg-danger-subtle text-danger border border-danger small">Nuts (Walnuts)</span>
+            </div>
+
+            <h6 class="fw-bold text-light mb-2">Nutritional Values (Approx.):</h6>
+            <div class="row text-center g-2 text-muted small">
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>340</strong><br>Calories</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>8g</strong><br>Protein</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>22g</strong><br>Fats</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>16g</strong><br>Carbs</div></div>
+            </div>
+          </div>
+          <div class="modal-footer border-secondary">
+            <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+            <a href="reservation.html" class="btn btn-warning text-dark fw-bold rounded-pill px-4">Reserve Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 4: Seafood Bisque -->
+    <div class="modal fade" id="modal-bisque" tabindex="-1" aria-labelledby="modalBisqueLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark-subtle border border-warning rounded-4 shadow-lg text-light">
+          <div class="modal-header border-secondary">
+            <h5 class="modal-title fw-bold text-warning" id="modalBisqueLabel" style="font-family: 'Playfair Display', serif;"><i class="bi bi-droplet-half me-2"></i>Creamy Seafood Bisque</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="https://images.unsplash.com/photo-1534482421-64566f976cfa?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded-3 mb-3 object-fit-cover w-100" style="height:200px;" alt="Seafood Soup">
+            <h6 class="fw-bold text-light mb-1">Description:</h6>
+            <p class="text-muted small">Rich and velvety bisque prepared by roasting lobster and crab shells, blending with fresh cream, saffron, cognac, and garnished with pan-seared sea scallops and local shrimp.</p>
+            
+            <h6 class="fw-bold text-light mb-2">Allergens & Dietary:</h6>
+            <div class="mb-3">
+              <span class="badge bg-danger-subtle text-danger border border-danger small">Shellfish</span>
+              <span class="badge bg-danger-subtle text-danger border border-danger small">Dairy</span>
+              <span class="badge bg-danger-subtle text-danger border border-danger small">Gluten (Thickener)</span>
+            </div>
+
+            <h6 class="fw-bold text-light mb-2">Nutritional Values (Approx.):</h6>
+            <div class="row text-center g-2 text-muted small">
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>450</strong><br>Calories</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>26g</strong><br>Protein</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>28g</strong><br>Fats</div></div>
+              <div class="col-3"><div class="bg-dark p-2 rounded"><strong>14g</strong><br>Carbs</div></div>
+            </div>
+          </div>
+          <div class="modal-footer border-secondary">
+            <button type="button" class="btn btn-secondary rounded-pill px-4" data-bs-dismiss="modal">Close</button>
+            <a href="reservation.html" class="btn btn-warning text-dark fw-bold rounded-pill px-4">Reserve Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- (Other modals placeholders, mapped for Bootstrap validation consistency) -->
+    <div class="modal fade" id="modal-crostini" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-dark p-4 rounded-4 border border-warning text-light"><h5 class="text-warning fw-bold mb-2">Truffle Wild Mushroom Crostini</h5><p class="text-muted small">Porcini and wild woodland mushrooms sautéed with fresh garlic, cream and herbs. Placed over organic crusty baguette bread and drizzled with premium Italian truffle oil. Allergens: Gluten, Dairy.</p><button class="btn btn-secondary rounded-pill w-100" data-bs-dismiss="modal">Close</button></div></div></div>
+    <div class="modal fade" id="modal-tuna" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-dark p-4 rounded-4 border border-warning text-light"><h5 class="text-warning fw-bold mb-2">Pacific Bluefin Tuna Tartare</h5><p class="text-muted small">Raw sushi-grade bluefin tuna, hand-diced and dressed in soy, sesame and fresh ginger. Dressed with ripe avocado mash, cucumber cubes and fresh micro cilantro. Allergens: Raw Seafood, Soy.</p><button class="btn btn-secondary rounded-pill w-100" data-bs-dismiss="modal">Close</button></div></div></div>
+    <div class="modal fade" id="modal-risotto" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-dark p-4 rounded-4 border border-warning text-light"><h5 class="text-warning fw-bold mb-2">Saffron Porcini Risotto</h5><p class="text-muted small">Traditional Carnaroli rice slowly simmered with vegetable broth, premium Iranian saffron stigmas, and biological porcini mushrooms. Creamed with organic butter and aged Parmigiano Reggiano. Allergens: Dairy.</p><button class="btn btn-secondary rounded-pill w-100" data-bs-dismiss="modal">Close</button></div></div></div>
+    <div class="modal fade" id="modal-duck" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-dark p-4 rounded-4 border border-warning text-light"><h5 class="text-warning fw-bold mb-2">Pan-Seared Duck Breast</h5><p class="text-muted small">Gently seared Muscovy duck breast served medium rare. Rested and sliced, served over mashed sweet potatoes and heirloom glazed carrots. Drenched in organic sour cherry wine reduction. Allergens: Sulphites.</p><button class="btn btn-secondary rounded-pill w-100" data-bs-dismiss="modal">Close</button></div></div></div>
+    <div class="modal fade" id="modal-brulee" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-dark p-4 rounded-4 border border-warning text-light"><h5 class="text-warning fw-bold mb-2">Vanilla Bean Crème Brûlée</h5><p class="text-muted small">French classic baked egg-cream custard flavored with scraped Madagascar vanilla pods. Finished with an organic caramelized hard brown sugar crust. Allergens: Eggs, Dairy.</p><button class="btn btn-secondary rounded-pill w-100" data-bs-dismiss="modal">Close</button></div></div></div>
+    <div class="modal fade" id="modal-souffle" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-dark p-4 rounded-4 border border-warning text-light"><h5 class="text-warning fw-bold mb-2">Decadent Chocolate Soufflé</h5><p class="text-muted small">Delicate aerated chocolate cake prepared with 70% dark Belgian cocoa. Baked individually so that the interior remains liquid and molten. Served immediately. Allergens: Eggs, Dairy, Gluten.</p><button class="btn btn-secondary rounded-pill w-100" data-bs-dismiss="modal">Close</button></div></div></div>
+    <div class="modal fade" id="modal-wine" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-dark p-4 rounded-4 border border-warning text-light"><h5 class="text-warning fw-bold mb-2">Pinot Noir (Reserve Vintage)</h5><p class="text-muted small">Organic Pinot Noir aged 18 months in toasted French oak barrels. Earthy cherry aromatics, clean finish. Ideal accompaniment to steaks and wild mushrooms. Allergens: Sulphites.</p><button class="btn btn-secondary rounded-pill w-100" data-bs-dismiss="modal">Close</button></div></div></div>
+    <div class="modal fade" id="modal-mocktail" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content bg-dark p-4 rounded-4 border border-warning text-light"><h5 class="text-warning fw-bold mb-2">Hibiscus Elderflower Fizz</h5><p class="text-muted small">Organic wild hibiscus extracts boiled with cane sugar, shaken with elderflower botanical syrup, sparkling spring water and fresh lime extract. Allergen-free, vegan.</p><button class="btn btn-secondary rounded-pill w-100" data-bs-dismiss="modal">Close</button></div></div></div>
+    
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-dark-subtle border-top border-warning-subtle py-5 mt-auto text-light">
+    <div class="container">
+      <div class="row g-4">
+        <!-- About Column -->
+        <div class="col-lg-4 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;"><i class="bi bi-star-fill me-2"></i>L'Étoile Dorée</h5>
+          <p class="text-muted small leading-relaxed">Experience culinary excellence where tradition meets modern innovation. Our award-winning chefs craft masterpieces from organic, locally-sourced ingredients to bring you a dining experience like no other.</p>
+          <div class="d-flex gap-3 mt-3">
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-warning rounded-circle" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html" class="text-decoration-none text-muted small link-warning">Home</a></li>
+            <li class="mb-2"><a href="about.html" class="text-decoration-none text-muted small link-warning">About Us</a></li>
+            <li class="mb-2"><a href="menu.html" class="text-decoration-none text-muted small link-warning">Our Menu</a></li>
+            <li class="mb-2"><a href="services.html" class="text-decoration-none text-muted small link-warning">Services</a></li>
+            <li class="mb-2"><a href="gallery.html" class="text-decoration-none text-muted small link-warning">Gallery</a></li>
+          </ul>
+        </div>
+        <!-- Opening Hours -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;">Opening Hours</h5>
+          <ul class="list-unstyled text-muted small">
+            <li class="mb-2 d-flex justify-content-between"><span>Monday - Friday</span> <span>11:00 AM - 10:00 PM</span></li>
+            <li class="mb-2 d-flex justify-content-between"><span>Saturday</span> <span>10:00 AM - 11:00 PM</span></li>
+            <li class="mb-2 d-flex justify-content-between"><span>Sunday</span> <span>10:00 AM - 9:00 PM</span></li>
+            <li class="mb-2 border-top border-secondary pt-2 text-warning d-flex justify-content-between fw-bold"><span>Happy Hours</span> <span>4:00 PM - 7:00 PM</span></li>
+          </ul>
+        </div>
+        <!-- Contact & Newsletter -->
+        <div class="col-lg-3 col-md-6">
+          <h5 class="text-warning fw-bold mb-3" style="font-family: 'Playfair Display', serif;">Newsletter</h5>
+          <p class="text-muted small">Subscribe for gourmet recipes, events, and special promo alerts.</p>
+          <form class="input-group mb-3">
+            <input type="email" class="form-control bg-dark border-secondary text-white small" placeholder="Your Email" aria-label="Recipient's email" required>
+            <button class="btn btn-warning text-dark fw-bold" type="submit">Join</button>
+          </form>
+          <p class="text-muted small mb-1"><i class="bi bi-geo-alt-fill text-warning me-2"></i>123 Gourmet Blvd, Food City</p>
+          <p class="text-muted small mb-0"><i class="bi bi-telephone-fill text-warning me-2"></i>+1 (555) 123-4567</p>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="text-muted mb-0 small">&copy;  2026 L'Étoile Dorée. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="text-muted mb-0 small">Designed as a premium College Mini-Project.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 CDN JS Bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
